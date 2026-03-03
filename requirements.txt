@@ -1,0 +1,8 @@
+monai[fire]==1.5.2
+torch
+numpy
+nibabel
+SimpleITK
+pytorch-ignite
+matplotlib
+huggingface_hub
